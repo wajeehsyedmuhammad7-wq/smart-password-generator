@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Password Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Smart Password Generator 🔐</h1>
+
+<p>Why do you need this password?</p>
+
+<select id="purpose">
+<option value="gaming">Gaming</option>
+<option value="social">Social Media</option>
+<option value="website">Website Account</option>
+<option value="email">Email</option>
+<option value="bank">Banking</option>
+<option value="secure">Super Secure</option>
+</select>
+
+<br><br>
+
+<button onclick="generatePasswords()">Generate Passwords</button>
+
+<div id="passwordList"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
